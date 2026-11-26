@@ -1,0 +1,23 @@
+{
+  "repo": "tekla-structures-diamond-bim",
+  "product": "Tekla Structures Diamond BIM",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "tekla-structures-diamond-bim",
+    "tekla-structures",
+    "tekla-structures-bim",
+    "how-to-install-tekla-structures",
+    "how-to-setup-tekla-structures",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "tekla-diamond"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Tekla Structures Diamond BIM"
+}
